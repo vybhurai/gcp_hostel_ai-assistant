@@ -1,0 +1,7 @@
+{
+  "name": "GCP Hostel Assistant",
+  "description": "AI-powered Smart Hostel Assistant using Gemini and simulated GCP services for students and admins.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
